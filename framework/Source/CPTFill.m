@@ -28,7 +28,7 @@
  **/
 +(nonnull instancetype)fillWithColor:(nonnull CPTColor *)aColor
 {
-    return [[_CPTFillColor alloc] initWithColor:aColor];
+    return [[CPTFillColor alloc] initWithColor:aColor];
 }
 
 /** @brief Creates and returns a new CPTFill instance initialized with a given gradient.
@@ -37,7 +37,7 @@
  **/
 +(nonnull instancetype)fillWithGradient:(nonnull CPTGradient *)aGradient
 {
-    return [[_CPTFillGradient alloc] initWithGradient:aGradient];
+    return [[CPTFillGradient alloc] initWithGradient:aGradient];
 }
 
 /** @brief Creates and returns a new CPTFill instance initialized with a given image.
@@ -46,7 +46,7 @@
  **/
 +(nonnull instancetype)fillWithImage:(nonnull CPTImage *)anImage
 {
-    return [[_CPTFillImage alloc] initWithImage:anImage];
+    return [[CPTFillImage alloc] initWithImage:anImage];
 }
 
 /** @brief Initializes a newly allocated CPTFill object with the provided color.
@@ -55,7 +55,7 @@
  **/
 -(nonnull instancetype)initWithColor:(nonnull CPTColor *)aColor
 {
-    self = [[_CPTFillColor alloc] initWithColor:aColor];
+    self = [[CPTFillColor alloc] initWithColor:aColor];
 
     return self;
 }
@@ -66,7 +66,7 @@
  **/
 -(nonnull instancetype)initWithGradient:(nonnull CPTGradient *)aGradient
 {
-    self = [[_CPTFillGradient alloc] initWithGradient:aGradient];
+    self = [[CPTFillGradient alloc] initWithGradient:aGradient];
 
     return self;
 }
@@ -77,7 +77,7 @@
  **/
 -(nonnull instancetype)initWithImage:(nonnull CPTImage *)anImage
 {
-    self = [[_CPTFillImage alloc] initWithImage:anImage];
+    self = [[CPTFillImage alloc] initWithImage:anImage];
 
     return self;
 }

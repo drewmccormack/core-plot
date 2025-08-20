@@ -3,7 +3,7 @@
 #import "CPTColor.h"
 
 /// @cond
-@interface _CPTFillColor()
+@interface CPTFillColor()
 
 @property (nonatomic, readwrite, copy, nonnull) CPTColor *fillColor;
 
@@ -16,7 +16,7 @@
  *  Drawing methods are provided to fill rectangular areas and arbitrary drawing paths.
  **/
 
-@implementation _CPTFillColor
+@implementation CPTFillColor
 
 /** @property nonnull CPTColor *fillColor
  *  @brief The fill color.
@@ -87,7 +87,7 @@
 
 -(nonnull id)copyWithZone:(nullable NSZone *)zone
 {
-    _CPTFillColor *copy = [[[self class] allocWithZone:zone] init];
+    CPTFillColor *copy = [[[self class] allocWithZone:zone] init];
 
     copy.fillColor = self.fillColor;
 

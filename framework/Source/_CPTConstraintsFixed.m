@@ -3,7 +3,7 @@
 #import "_NSCoderExtensions.h"
 
 /// @cond
-@interface _CPTConstraintsFixed()
+@interface CPTConstraintsFixed()
 
 @property (nonatomic, readwrite) CGFloat offset;
 @property (nonatomic, readwrite) BOOL isFixedToLower;
@@ -18,7 +18,7 @@
  *
  *  Supports fixed distance from either end of the range and a proportional fraction of the range.
  **/
-@implementation _CPTConstraintsFixed
+@implementation CPTConstraintsFixed
 
 @synthesize offset;
 @synthesize isFixedToLower;
@@ -62,8 +62,8 @@
     if ( [self class] != [otherConstraint class] ) {
         return NO;
     }
-    return (self.offset == ((_CPTConstraintsFixed *)otherConstraint).offset) &&
-           (self.isFixedToLower == ((_CPTConstraintsFixed *)otherConstraint).isFixedToLower);
+    return (self.offset == ((CPTConstraintsFixed *)otherConstraint).offset) &&
+           (self.isFixedToLower == ((CPTConstraintsFixed *)otherConstraint).isFixedToLower);
 }
 
 #pragma mark -
@@ -92,7 +92,7 @@
 
 -(nonnull id)copyWithZone:(nullable NSZone *)zone
 {
-    _CPTConstraintsFixed *copy = [[[self class] allocWithZone:zone] init];
+    CPTConstraintsFixed *copy = [[[self class] allocWithZone:zone] init];
 
     copy.offset         = self.offset;
     copy.isFixedToLower = self.isFixedToLower;

@@ -3,7 +3,7 @@
 #import "CPTGradient.h"
 
 /// @cond
-@interface _CPTFillGradient()
+@interface CPTFillGradient()
 
 @property (nonatomic, readwrite, copy, nonnull) CPTGradient *fillGradient;
 
@@ -16,7 +16,7 @@
  *  Drawing methods are provided to fill rectangular areas and arbitrary drawing paths.
  **/
 
-@implementation _CPTFillGradient
+@implementation CPTFillGradient
 
 /** @property nonnull CPTGradient *fillGradient
  *  @brief The fill gradient.
@@ -73,7 +73,7 @@
 
 -(nonnull id)copyWithZone:(nullable NSZone *)zone
 {
-    _CPTFillGradient *copy = [[[self class] allocWithZone:zone] init];
+    CPTFillGradient *copy = [[[self class] allocWithZone:zone] init];
 
     copy.fillGradient = self.fillGradient;
 

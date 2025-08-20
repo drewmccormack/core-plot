@@ -3,7 +3,7 @@
 #import "CPTImage.h"
 
 /// @cond
-@interface _CPTFillImage()
+@interface CPTFillImage()
 
 @property (nonatomic, readwrite, copy, nonnull) CPTImage *fillImage;
 
@@ -16,7 +16,7 @@
  *  Drawing methods are provided to fill rectangular areas and arbitrary drawing paths.
  **/
 
-@implementation _CPTFillImage
+@implementation CPTFillImage
 
 /** @property nonnull CPTImage *fillImage
  *  @brief The fill image.
@@ -80,7 +80,7 @@
 
 -(nonnull id)copyWithZone:(nullable NSZone *)zone
 {
-    _CPTFillImage *copy = [[[self class] allocWithZone:zone] init];
+    CPTFillImage *copy = [[[self class] allocWithZone:zone] init];
 
     copy.fillImage = self.fillImage;
 
